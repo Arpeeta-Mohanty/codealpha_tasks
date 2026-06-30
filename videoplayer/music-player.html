@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Music Player</title>
+    <link rel="stylesheet" href="music-player.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="music-player">
+        <!-- Album Art Section -->
+        <div class="album-art-container">
+            <div class="album-art">
+                <img id="albumCover" src="https://via.placeholder.com/300x300/667eea/ffffff?text=Music" alt="Album Cover">
+                <div class="vinyl-overlay"></div>
+            </div>
+            <div class="song-info">
+                <h2 id="songTitle">Select a Song</h2>
+                <p id="artistName">Artist Name</p>
+                <p id="albumName">Album Name</p>
+            </div>
+        </div>
+
+        <!-- Progress Section -->
+        <div class="progress-section">
+            <span id="currentTime">0:00</span>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                    <div id="progressHandle" class="progress-handle"></div>
+                </div>
+            </div>
+            <span id="totalTime">0:00</span>
+        </div>
+
+        <!-- Controls Section -->
+        <div class="controls-section">
+            <button id="shuffleBtn" class="control-btn secondary" title="Shuffle">
+                <i class="fas fa-random"></i>
+            </button>
+            <button id="prevBtn" class="control-btn secondary" title="Previous">
+                <i class="fas fa-step-backward"></i>
+            </button>
+            <button id="playPauseBtn" class="control-btn primary" title="Play/Pause">
+                <i class="fas fa-play"></i>
+            </button>
+            <button id="nextBtn" class="control-btn secondary" title="Next">
+                <i class="fas fa-step-forward"></i>
+            </button>
+            <button id="repeatBtn" class="control-btn secondary" title="Repeat">
+                <i class="fas fa-redo"></i>
+            </button>
+        </div>
+
+        <!-- Volume and Additional Controls -->
+        <div class="volume-section">
+            <button id="muteBtn" class="volume-btn" title="Mute">
+                <i class="fas fa-volume-up"></i>
+            </button>
+            <div class="volume-container">
+                <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="70">
+            </div>
+            <button id="playlistBtn" class="volume-btn" title="Playlist">
+                <i class="fas fa-list"></i>
+            </button>
+        </div>
+
+        <!-- Playlist Section -->
+        <div id="playlistContainer" class="playlist-container">
+            <div class="playlist-header">
+                <h3>Playlist</h3>
+                <button id="closePlaylist" class="close-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div id="playlist" class="playlist">
+                <!-- Playlist items will be dynamically added here -->
+            </div>
+        </div>
+
+        <!-- Audio Element -->
+        <audio id="audioPlayer" preload="metadata"></audio>
+
+        <!-- Upload Section -->
+        <div class="upload-section">
+            <label for="audioUpload" class="upload-btn">
+                <i class="fas fa-plus"></i>
+                Add Music
+            </label>
+            <input type="file" id="audioUpload" accept="audio/*" multiple style="display: none;">
+        </div>
+    </div>
+
+    <script src="music-player.js"></script>
+</body>
+</html>

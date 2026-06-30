@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Image Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Interactive Image Gallery</h1>
+            <p>Explore our collection of beautiful images</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Filter Navigation -->
+        <nav class="filter-nav">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="city">City</button>
+            <button class="filter-btn" data-filter="people">People</button>
+            <button class="filter-btn" data-filter="abstract">Abstract</button>
+        </nav>
+
+        <!-- Image Gallery -->
+        <div class="gallery-grid" id="gallery">
+            <!-- Nature Images -->
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/400/300?random=1" alt="Beautiful landscape" loading="lazy">
+                <div class="overlay">
+                    <h3>Mountain Vista</h3>
+                    <p>Breathtaking mountain landscape</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/400/300?random=2" alt="Forest path" loading="lazy">
+                <div class="overlay">
+                    <h3>Forest Path</h3>
+                    <p>Peaceful walk through nature</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/400/300?random=3" alt="Ocean waves" loading="lazy">
+                <div class="overlay">
+                    <h3>Ocean Waves</h3>
+                    <p>Endless blue horizon</p>
+                </div>
+            </div>
+
+            <!-- City Images -->
+            <div class="gallery-item" data-category="city">
+                <img src="https://picsum.photos/400/300?random=4" alt="City skyline" loading="lazy">
+                <div class="overlay">
+                    <h3>City Lights</h3>
+                    <p>Urban skyline at night</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="city">
+                <img src="https://picsum.photos/400/300?random=5" alt="Street view" loading="lazy">
+                <div class="overlay">
+                    <h3>Street Life</h3>
+                    <p>Bustling city streets</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="city">
+                <img src="https://picsum.photos/400/300?random=6" alt="Architecture" loading="lazy">
+                <div class="overlay">
+                    <h3>Modern Architecture</h3>
+                    <p>Contemporary building design</p>
+                </div>
+            </div>
+
+            <!-- People Images -->
+            <div class="gallery-item" data-category="people">
+                <img src="https://picsum.photos/400/300?random=7" alt="Portrait" loading="lazy">
+                <div class="overlay">
+                    <h3>Portrait</h3>
+                    <p>Capturing human emotion</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="people">
+                <img src="https://picsum.photos/400/300?random=8" alt="Group photo" loading="lazy">
+                <div class="overlay">
+                    <h3>Together</h3>
+                    <p>Moments of connection</p>
+                </div>
+            </div>
+
+            <!-- Abstract Images -->
+            <div class="gallery-item" data-category="abstract">
+                <img src="https://picsum.photos/400/300?random=9" alt="Abstract art" loading="lazy">
+                <div class="overlay">
+                    <h3>Abstract Forms</h3>
+                    <p>Colors and shapes in harmony</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="abstract">
+                <img src="https://picsum.photos/400/300?random=10" alt="Pattern" loading="lazy">
+                <div class="overlay">
+                    <h3>Geometric Pattern</h3>
+                    <p>Mathematical beauty</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="abstract">
+                <img src="https://picsum.photos/400/300?random=11" alt="Texture" loading="lazy">
+                <div class="overlay">
+                    <h3>Texture Study</h3>
+                    <p>Surface and depth</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/400/300?random=12" alt="Sunset" loading="lazy">
+                <div class="overlay">
+                    <h3>Golden Hour</h3>
+                    <p>Perfect sunset moment</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="close-btn" id="close-btn">&times;</span>
+            <img class="lightbox-img" id="lightbox-img" alt="">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-description"></p>
+            </div>
+            <button class="nav-btn prev-btn" id="prev-btn">&#8249;</button>
+            <button class="nav-btn next-btn" id="next-btn">&#8250;</button>
+        </div>
+    </div>
+
+    <!-- Loading Animation -->
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Interactive Image Gallery. Built with HTML, CSS & JavaScript.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
